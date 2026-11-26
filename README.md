@@ -1,45 +1,44 @@
-# Ioannis (John) Lazaridis
+**AI/ML engineer — enterprise integration — Athens.**
 
-**ENTERPRISE AI INTEGRATION · SAP / BI / LEGACY SYSTEMS · ATHENS, GR · BILINGUAL GR/EN**
+I read the AI fine print so you don't have to: agentic RAG in production, tests public, failures included.
 
-> I build with AI. I write by hand.
+`9,123` chunks indexed · `695` tests · `547→61` MB · `12/15` mentees in AI roles — the failures are public too.
 
-> Building AI that holds under pressure. SAP, BI, and legacy systems included. 87 tests on the live system. 12 of 15 engineers I trained are now in AI roles.
+![divider](assets/divider.svg)
 
-## Currently
+## Pinned
 
-Building an evaluation dashboard for the production RAG system. Open to senior AI/ML roles, Athens or remote EU/US. Not in a hurry.
+Live links first. Everything below is clickable and running.
 
-## Selected Work
-
-| Project | What it is | Proof |
+| Repo | What it proves | Link |
 |---|---|---|
-| **Alkiviades** | Agentic RAG consultant. Tool calling, SSE streaming, bilingual EN/GR | [alkiviades.cc](https://alkiviades.cc) · 2,461 docs · 87 tests · **LIVE** |
-| **OCRSuite** | Zero-cloud document digitization. Vision LLMs, no API keys | [Repo](https://github.com/Rumbleaxe/OCRSuite) · 27 commits · **SHIPPED** |
-| **hebikata** | Live Python learning platform. pytest in the browser | [Live](https://hebikatagit-a96zsajn6ln94t2xfnxpcm.streamlit.app) · 39 tests · Apache 2.0 · **LIVE** |
-| **slidesh** | Dual-runtime presentation compiler. Typed AST | [Repo](https://github.com/Rumbleaxe/slidesh) · tests tracked as debt |
-| **Pylon** | Enterprise banking chatbot. 4 agents, Guard Agent with 6 policies | [Repo](https://github.com/Rumbleaxe/Pylon) · 8 spec docs · **DESIGN PHASE** |
+| **OCRSuite** — zero-cloud document AI | on-prem by design · 27 commits · GDPR/NIS2 ready | [repo](https://github.com/Rumbleaxe/OCRSuite) |
+| **hebikata** — live Python kata platform | 15 exercises · 39 tests · Apache 2.0 · live | [live](https://hebikatagit-a96zsajn6ln94t2xfnxpcm.streamlit.app) · [repo](https://github.com/Rumbleaxe/hebikata) |
+| **slidesh** — dual-runtime presentation compiler | typed AST · 14 commits · tests tracked as open debt | [repo](https://github.com/Rumbleaxe/slidesh) |
+| **BuzzBounce** — game dev experiment | creative breadth · honest status: experiment | [repo](https://github.com/Rumbleaxe/BuzzBounce) |
 
-## Private Work
-
-Private multi-agent platform: 288 tests, 93% coverage. Architecture summary and a redacted test run available on request.
-
-## Mentorship
-
-12 of 15 engineers I trained are now in AI roles. Three documented curricula, one deployed practice platform.
+The flagship is a deployment, not a repo: **[alkiviades.cc](https://alkiviades.cc)** — live agentic RAG, hosted MCP endpoint, evaluation harness.
 
 ## Stack
 
-- **AI / LLM:** RAG, agentic systems, LangGraph, Ollama, evaluation and guardrails
-- **Enterprise:** SAP / BI interfacing, MCP, REST / SOAP, zero-cloud and on-prem delivery
-- **Backend:** Python, FastAPI, SSE, JWT, PostgreSQL, Redis
-- **Infrastructure:** Docker, Kubernetes, GitHub Actions, Render, Cloudflare
-- **Quality:** pytest, mypy, Ruff, ISO 9001, FMEA
+[![ai-llm](https://img.shields.io/static/v1?label=AI%2FLLM&message=deepseek%20%C2%B7%20ollama%20%C2%B7%20langgraph%20%C2%B7%20chromadb%20%C2%B7%20rag%20%C2%B7%20comfyui&color=414559&style=flat-square&labelColor=292c3c&logoColor=c6d0f5)](https://github.com/Rumbleaxe)
+[![backend](https://img.shields.io/static/v1?label=BACKEND&message=python%20%C2%B7%20fastapi%20%C2%B7%20flask%20%C2%B7%20typescript%20%C2%B7%20go%20%C2%B7%20sql&color=414559&style=flat-square&labelColor=292c3c&logoColor=c6d0f5)](https://github.com/Rumbleaxe)
+[![frontend](https://img.shields.io/static/v1?label=FRONTEND&message=react%20%C2%B7%20next.js%20%C2%B7%20tailwind%20%C2%B7%20zustand&color=414559&style=flat-square&labelColor=292c3c&logoColor=c6d0f5)](https://github.com/Rumbleaxe)
+[![infra](https://img.shields.io/static/v1?label=INFRA&message=docker%20%C2%B7%20kubernetes%20%C2%B7%20gcp%20%C2%B7%20azure%20%C2%B7%20render%20%C2%B7%20cloudflare&color=414559&style=flat-square&labelColor=292c3c&logoColor=c6d0f5)](https://github.com/Rumbleaxe)
+[![quality](https://img.shields.io/static/v1?label=QUALITY&message=pytest%20%C2%B7%20mypy%20%C2%B7%20ruff%20%C2%B7%20tdd%20%C2%B7%20iso%209001%20%C2%B7%20fmea&color=414559&style=flat-square&labelColor=292c3c&logoColor=c6d0f5)](https://github.com/Rumbleaxe)
+
+<details>
+<summary>Private work</summary>
+
+Private multi-agent platform: 288 tests, 93% coverage. Architecture summary and a redacted test run on request.
+
+</details>
 
 ## Reach
 
-- [rumbleaxe.helioho.st](https://rumbleaxe.helioho.st)
-- [linkedin.com/in/ioannislazaridis](https://linkedin.com/in/ioannislazaridis)
-- [i.d.lazaridis@gmail.com](mailto:i.d.lazaridis@gmail.com)
-
-*Last revised: Sep 2026*
+[![email](https://img.shields.io/static/v1?label=&message=i.d.lazaridis%40gmail.com&color=414559&style=flat-square&labelColor=292c3c&logo=gmail&logoColor=c6d0f5)](mailto:i.d.lazaridis@gmail.com)
+[![linkedin](https://img.shields.io/static/v1?label=&message=linkedin&color=414559&style=flat-square&labelColor=292c3c&logo=linkedin&logoColor=c6d0f5)](https://linkedin.com/in/ioannislazaridis)
+[![github](https://img.shields.io/static/v1?label=&message=github&color=414559&style=flat-square&labelColor=292c3c&logo=github&logoColor=c6d0f5)](https://github.com/Rumbleaxe)
+[![x](https://img.shields.io/static/v1?label=&message=%40idlaz_fusrodah&color=414559&style=flat-square&labelColor=292c3c&logo=x&logoColor=c6d0f5)](https://x.com/idlaz_fusrodah)
+[![site](https://img.shields.io/static/v1?label=&message=site&color=414559&style=flat-square&labelColor=292c3c&logoColor=c6d0f5)](https://rumbleaxe.helioho.st)
+[![live](https://img.shields.io/static/v1?label=&message=live%20system&color=a6d189&style=flat-square&labelColor=292c3c&logoColor=232634)](https://alkiviades.cc)
